@@ -1,14 +1,15 @@
-import 'package:flutter/material.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MyFloatingBtn extends StatelessWidget {
   const MyFloatingBtn({
-    Key? key,
+    super.key,
     required this.icon,
     required this.color,
     this.onPressed,
-  }) : super(key: key);
+  });
 
-  final IconData icon;
+  final FaIconData icon;
   final Color color;
   final Function()? onPressed;
   @override
@@ -18,7 +19,7 @@ class MyFloatingBtn extends StatelessWidget {
       fillColor: color,
       onPressed: onPressed,
       shape: CircleBorder(),
-      child: Icon(icon),
+      child: FaIcon(icon),
     );
   }
 }

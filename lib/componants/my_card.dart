@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MyCard extends StatelessWidget {
   const MyCard({this.child, this.color, this.onPressed, super.key});

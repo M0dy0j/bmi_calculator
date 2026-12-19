@@ -1,6 +1,6 @@
 import 'package:bmi_calculator/componants/card_data.dart';
 import 'package:bmi_calculator/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'componants/my_FAB.dart';
 import 'componants/my_card.dart';
@@ -148,7 +148,7 @@ class _MyHomePageState extends State<MyHomePage> {
             width: double.infinity,
             child: Text(
               'CALCULATE',
-              style: Theme.of(context).textTheme.headline6,
+              style: Theme.of(context).textTheme.titleLarge,
               // style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
             ),
           )

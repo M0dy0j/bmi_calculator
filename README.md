@@ -1,16 +1,27 @@
-# bmi_calculator
+# BMI Calculator
 
-A new Flutter project.
+A Flutter app that calculates Body Mass Index from gender, height and weight, with a card-based design.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Gender cards, a height slider and plus/minus buttons for weight
+- A Calculate button (the result screen is still to be built)
+- Reusable card and button widgets
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, font_awesome_flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+Updated in December 2026 to Dart 3 and Flutter 3.50 (packages upgraded, analyzer errors fixed).
+
+---
+Made by [Mohammed Abu Joma](https://github.com/M0dy0j)
